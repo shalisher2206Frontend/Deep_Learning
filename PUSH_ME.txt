@@ -1,0 +1,8 @@
+How to push (simple):
+1. On github.com make a NEW empty PUBLIC repo called review-classifier (no README).
+2. Open a terminal in this folder and run:
+   git remote add origin https://github.com/<your-username>/review-classifier.git
+   git branch -M main
+   git push -u origin main
+The first commit "Freeze test set" proves the test set existed before training.
+Results (numbers, plots, predictions) come later as one more commit.
