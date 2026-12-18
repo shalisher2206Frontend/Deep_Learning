@@ -5,7 +5,7 @@ import pandas as pd
 import torch
 from sklearn.metrics import accuracy_score, f1_score, confusion_matrix
 
-LABELS = ["positive", "quality", "wrong_item", "delivery"]
+LABELS = ["positive", "quality", "wrong_item", "delivery_service"]
 L2I = {l: i for i, l in enumerate(LABELS)}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
