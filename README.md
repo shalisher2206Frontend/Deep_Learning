@@ -58,3 +58,12 @@ python src/predict.py "Тауар уақытында келмеді"            
 Results: `results/experiments.csv` (every run), `results/summary.csv` (mean ± std), `results/predictions/*.csv` (saved test predictions), `results/figures/` (loss curves, confusion matrices). Demo: `demo.ipynb` (one cell).
 
 Seeds 0, 1, 2. Hardware: 4-core CPU, 16 GB RAM, no GPU. Python 3.13, versions pinned in `requirements.txt`.
+
+## Results (filled after training, CPU, seeds 0/1/2)
+| run | test macro-F1 |
+|---|---|
+| LSTM from zero (3 seeds) | 0.435 ± 0.038 |
+| Transformer fine-tuned (3 seeds) | 0.524 ± 0.032 |
+| Transformer, max length 32 (seed 0) | 0.485 |
+
+Trained weights: LSTM weights are in `weights/`. Transformer weights (seed 0, ~520 MB): **<add your Google Drive / Hugging Face link here>** — unzip into `models/bert_len128_seed0/` to use `src/predict.py` and `demo.ipynb`.

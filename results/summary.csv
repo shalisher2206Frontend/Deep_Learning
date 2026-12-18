@@ -1,0 +1,4 @@
+config,n_seeds,macro_f1_mean,macro_f1_std,accuracy_mean
+bert_len128,3,0.5237,0.0319,0.592
+bert_len32,1,0.4853,,0.5862
+lstm_len128,3,0.4354,0.0379,0.5517

@@ -1,0 +1,9 @@
+run,model,seed,max_len,epochs,lr,val_macro_f1,test_accuracy,test_macro_f1,minutes,note
+lstm_len128_seed0_BUG,lstm,0,128,10,0.001,0.6111,0.7065,0.4504,0.6,"FAILED: bug - label list still said 'delivery', so all delivery_service reviews were silently dropped from train/val/test (92 of 116 test reviews used). Fixed in src/common.py and rerun."
+lstm_len128_seed0,lstm,0,128,10,0.001,0.7892,0.569,0.4633,0.8,
+lstm_len128_seed1,lstm,1,128,10,0.001,0.7977,0.5603,0.4507,0.7,
+lstm_len128_seed2,lstm,2,128,10,0.001,0.7947,0.5259,0.3922,0.8,
+bert_len128_seed0,bert,0,128,3,3e-05,0.8203,0.5862,0.5358,19.3,
+bert_len128_seed1,bert,1,128,3,3e-05,0.8147,0.5862,0.4875,19.6,
+bert_len128_seed2,bert,2,128,3,3e-05,0.8173,0.6034,0.5478,19.5,
+bert_len32_seed0,bert,0,32,3,3e-05,0.7706,0.5862,0.4853,8.8,
