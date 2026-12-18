@@ -1,0 +1,8 @@
+# Overwrite this file with: python src/save_env.py  (run it where you trained, e.g. Colab)
+torch==2.16.0
+torchvision==0.29.2
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.10.0
+matplotlib==3.11.2
+pillow==13.0.0

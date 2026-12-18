@@ -1,0 +1,10 @@
+# Weights are too big for GitHub: upload them to Google Drive and put the link in the README.
+runs/*/best.pt
+__pycache__/
+.ipynb_checkpoints/
+*.HEIC
+*.heic
+.DS_Store
+
+# Original phone photos stay on your laptop (show them at the defense)
+raw/
